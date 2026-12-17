@@ -1,0 +1,10 @@
+2026-12-17 08:00:01 INFO System started successfully
+2026-12-17 08:01:15 INFO User logged in
+2026-12-17 08:02:20 WARNING High memory usage detected
+2026-12-17 08:03:10 ERROR Database connection failed
+2026-12-17 08:04:30 CRITICAL System service unavailable
+2026-12-17 08:05:12 WARNING Failed login attempt
+2026-12-17 08:06:40 ERROR Authentication failed
+2026-12-17 08:07:50 INFO Backup completed
+2026-12-17 08:08:10 WARNING Unauthorized access detected
+2026-12-17 08:09:20 DEBUG Debugging information
