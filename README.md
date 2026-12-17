@@ -62,7 +62,7 @@ Log-Analyzer/
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+https://github.com/haiderbyt3-max/Python-Log-Analyzer
 ```
 
 Navigate to the project directory:
